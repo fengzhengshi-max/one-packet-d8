@@ -7,9 +7,10 @@ import { existsSync, mkdirSync, writeFileSync } from "node:fs";
 // two minutes, and no egg, cheese or chilli oil is involved. Second draft:
 // the first draft ran 182 characters, two over the gate, so the wording was
 // tightened — "smoking-hot oil" to "smoking oil", the soft ending cut to a
-// three-beat finish — without losing a single sense detail.
+// three-beat finish — without losing a single sense detail. Third touch:
+// "Fry" became "Sizzle", so the sentence opens on the sound itself.
 const ENTRY =
-  "Fry sliced spring onions in smoking oil until they crackle and char, then pour that green-gold oil over the noodles — the broth turns smoky, glossy, alive.";
+  "Sizzle sliced spring onions in smoking oil until they crackle and char, then pour that green-gold oil over the noodles — the broth turns smoky, glossy, alive.";
 
 const MIN_CHARS = 1;
 const MAX_CHARS = 180;
